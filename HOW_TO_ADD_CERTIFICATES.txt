@@ -1,0 +1,165 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                   HOW TO ADD YOUR CERTIFICATES                               ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🎯 QUICK GUIDE - 3 SIMPLE STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: PREPARE YOUR CERTIFICATES
+──────────────────────────────────
+1. Scan or take clear photos of your 6 certificates
+2. Save them on your computer
+3. They can be JPG or PNG format (both work!)
+
+STEP 2: RENAME YOUR FILES
+──────────────────────────
+Rename your certificate files to match these exact names:
+
+cert1.jpg (or cert1.png)  →  Full Stack Development - NxtWave CCBP 4.0
+cert2.jpg (or cert2.png)  →  Cyber Defense using Python
+cert3.jpg (or cert3.png)  →  DevOps - Hands-on Training
+cert4.jpg (or cert4.png)  →  Project Management - CCBP 4.0
+cert5.jpg (or cert5.png)  →  Amazon Web Services - CCBP 4.0
+cert6.jpg (or cert6.png)  →  Hadoop - Hands-on Training
+
+STEP 3: COPY TO CERTIFICATES FOLDER
+────────────────────────────────────
+1. Open the "certificates" folder in your portfolio
+2. Copy all 6 renamed certificate files into this folder
+3. Refresh your browser (press F5)
+4. Your certificates will now appear! ✨
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ 📂 FOLDER STRUCTURE                                                          ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║ Your Portfolio/                                                              ║
+║ ├── index.html                                                               ║
+║ ├── styles.css                                                               ║
+║ ├── script.js                                                                ║
+║ ├── profile.jpg                                                              ║
+║ └── certificates/                                                            ║
+║     ├── cert1.jpg  ← Add your certificate here                              ║
+║     ├── cert2.jpg  ← Add your certificate here                              ║
+║     ├── cert3.jpg  ← Add your certificate here                              ║
+║     ├── cert4.jpg  ← Add your certificate here                              ║
+║     ├── cert5.jpg  ← Add your certificate here                              ║
+║     └── cert6.jpg  ← Add your certificate here                              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✨ NEW FEATURES ADDED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ PLACEHOLDER IMAGES
+  If certificates are missing, you'll see placeholder boxes with instructions
+  This helps you see the layout even before adding images
+
+✓ SUPPORTS BOTH JPG AND PNG
+  You can use either .jpg or .png format
+  The website will automatically try both formats
+
+✓ AUTOMATIC FALLBACK
+  If cert1.jpg is not found, it will try cert1.png
+  If neither exists, shows a helpful placeholder
+
+✓ CERTIFICATE NAMES VISIBLE
+  Each certificate shows its name in bright cyan below the image
+  Names are already set up for your 6 certifications
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ 💡 TIPS FOR BEST RESULTS                                                     ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║ ✓ Use high-quality scans (300 DPI or higher)                                ║
+║ ✓ Make sure certificate text is readable                                    ║
+║ ✓ Recommended size: 1200x900 pixels or similar                              ║
+║ ✓ Keep file size under 500KB for faster loading                             ║
+║ ✓ Use landscape orientation if possible                                     ║
+║ ✓ Ensure good lighting if taking photos                                     ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🔧 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PROBLEM: Certificates still not showing
+SOLUTION: 
+  1. Check file names match exactly (cert1.jpg, cert2.jpg, etc.)
+  2. Make sure files are in the "certificates" folder
+  3. Clear browser cache (Ctrl + F5)
+  4. Check file extensions (.jpg or .png, not .jpeg)
+
+PROBLEM: Images look stretched or distorted
+SOLUTION:
+  1. Use landscape-oriented images
+  2. Recommended aspect ratio: 4:3 or 16:9
+  3. Resize images to around 1200x900 pixels
+
+PROBLEM: File size too large
+SOLUTION:
+  1. Use online image compressor (tinypng.com, compressor.io)
+  2. Save as JPG with 80-90% quality
+  3. Target file size: under 500KB per certificate
+
+PROBLEM: Profile photo not showing
+SOLUTION:
+  1. Make sure profile.jpg is in the main folder (not in certificates)
+  2. Clear browser cache (Ctrl + F5)
+  3. Check the file name is exactly "profile.jpg"
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ 📸 CURRENT STATUS                                                            ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║ Profile Image:  ✅ profile.jpg exists                                        ║
+║ Certificate 1:  ⚠️  Add cert1.jpg or cert1.png                              ║
+║ Certificate 2:  ⚠️  Add cert2.jpg or cert2.png                              ║
+║ Certificate 3:  ⚠️  Add cert3.jpg or cert3.png                              ║
+║ Certificate 4:  ⚠️  Add cert4.jpg or cert4.png                              ║
+║ Certificate 5:  ⚠️  Add cert5.jpg or cert5.png                              ║
+║ Certificate 6:  ⚠️  Add cert6.jpg or cert6.png                              ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🎨 WHAT YOU'LL SEE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+BEFORE ADDING CERTIFICATES:
+┌─────────────────────────┐
+│                         │
+│    Certificate 1        │
+│  Add cert1.jpg or png   │
+│                         │
+└─────────────────────────┘
+Full Stack Development
+
+AFTER ADDING CERTIFICATES:
+┌─────────────────────────┐
+│                         │
+│  [Your Certificate]     │
+│  [Image Displays Here]  │
+│                         │
+└─────────────────────────┘
+Full Stack Development
+
+✨ Click any certificate to view it in full size!
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ 🚀 READY TO GO!                                                              ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║ Once you add your certificates:                                             ║
+║ 1. They'll display beautifully with the dark theme                          ║
+║ 2. Hover effects will show cyan glow                                        ║
+║ 3. Click to view in full-screen modal                                       ║
+║ 4. Names appear in bright cyan below each certificate                       ║
+║                                                                              ║
+║ Your portfolio will look amazing! 🎉                                         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+Need more help? Check these files:
+• certificates/INSTRUCTIONS.txt
+• certificates/README.md
+• QUICK_REFERENCE.txt

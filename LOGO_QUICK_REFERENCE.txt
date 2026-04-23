@@ -1,0 +1,160 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                        LOGO QUICK REFERENCE                                  ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+🎨 YOUR LOGO FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 logo.svg (200x200)          →  Full-size icon logo
+📁 logo-small.svg (50x50)      →  Navbar logo (currently active)
+📁 favicon.svg (32x32)         →  Browser tab icon (currently active)
+📁 logo-full.svg (400x120)     →  Logo with text
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ 🎯 LOGO DESIGN                                                               ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║     ╭─────────╮                                                              ║
+║     │         │                                                              ║
+║     │   S A   │  ← Your initials in bright cyan                             ║
+║     │         │                                                              ║
+║     ╰─────────╯                                                              ║
+║                                                                              ║
+║  Colors: Cyan (#66FCF1) + Teal (#45A29E)                                    ║
+║  Style: Modern, Tech-inspired, Circular                                     ║
+║  Effect: Glows and rotates on hover                                         ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+✅ CURRENTLY ACTIVE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Navbar (top-left):     logo-small.svg with "Shiny Athiyan" text
+✓ Browser tab:           favicon.svg
+✓ Hover effect:          360° rotation with cyan glow
+✓ Color scheme:          Matches website theme perfectly
+
+🎨 COLOR PALETTE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+████  #66FCF1  Bright Cyan    (Primary - letters, glow)
+████  #45A29E  Teal           (Secondary - accents, borders)
+████  #0B0C10  Dark           (Background)
+████  #C5C6C7  Light Gray     (Text)
+
+📍 WHERE TO USE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SOCIAL MEDIA:
+  LinkedIn Profile     →  logo.svg (400x400)
+  GitHub Profile       →  logo.svg (460x460)
+  Twitter Avatar       →  logo.svg (400x400)
+
+DOCUMENTS:
+  Resume Header        →  logo-full.svg
+  Email Signature      →  logo-small.svg (150x150)
+  Business Card        →  logo-full.svg
+
+WEBSITE:
+  Navbar              →  logo-small.svg ✅ (already active)
+  Browser Tab         →  favicon.svg ✅ (already active)
+  Footer              →  logo-small.svg (optional)
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║ 🚀 QUICK ACTIONS                                                             ║
+╠══════════════════════════════════════════════════════════════════════════════╣
+║                                                                              ║
+║ VIEW LOGO IN WEBSITE:                                                        ║
+║   → Open index.html in browser                                              ║
+║   → Look at top-left corner (navbar)                                        ║
+║   → Hover over logo to see rotation effect                                  ║
+║                                                                              ║
+║ USE FOR LINKEDIN:                                                            ║
+║   → Open logo.svg                                                            ║
+║   → Take screenshot or export as PNG                                        ║
+║   → Upload as profile picture                                               ║
+║                                                                              ║
+║ USE FOR EMAIL SIGNATURE:                                                     ║
+║   → Open logo-small.svg                                                      ║
+║   → Export as PNG (150x150)                                                 ║
+║   → Insert in email signature                                               ║
+║                                                                              ║
+║ EDIT LOGO:                                                                   ║
+║   → Open .svg file in text editor                                           ║
+║   → Or use Inkscape, Illustrator, Figma                                     ║
+║   → Modify colors, shapes, text                                             ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+💡 LOGO FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ Scalable vector format (perfect quality at any size)
+✨ Matches website color scheme
+✨ Professional and memorable
+✨ Modern tech aesthetic
+✨ Animated hover effects
+✨ Works on light and dark backgrounds
+✨ Easy to customize
+
+📐 RECOMMENDED SIZES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Navbar:              50x50px   (logo-small.svg)
+Social Media:        400x400px (logo.svg)
+Email Signature:     150x150px (logo-small.svg)
+Business Card:       Use logo-full.svg
+Resume Header:       Use logo-full.svg
+Favicon:             32x32px   (favicon.svg)
+
+🎯 LOGO VARIATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ICON ONLY:
+  ╭───╮
+  │SA │  ← Use when space is limited
+  ╰───╯
+
+ICON + TEXT:
+  ╭───╮
+  │SA │  Shiny Athiyan
+  ╰───╯  Full-Stack Developer
+         ─────────────── • • •
+
+FAVICON:
+  ┌──┐
+  │SA│  ← Browser tab icon
+  └──┘
+
+🔧 CUSTOMIZATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+To change colors:
+  1. Open .svg file in text editor
+  2. Find: #66FCF1 (cyan)
+  3. Replace with your color
+  4. Save and refresh
+
+To edit design:
+  1. Open in Inkscape (free) or Illustrator
+  2. Modify shapes and text
+  3. Export as SVG
+
+✅ CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[✓] Logo created with SA initials
+[✓] Navbar logo active
+[✓] Favicon active in browser tab
+[✓] Hover animation working
+[✓] Colors match website theme
+[ ] Add logo to LinkedIn profile
+[ ] Add logo to GitHub profile
+[ ] Add logo to email signature
+[ ] Add logo to resume
+
+═══════════════════════════════════════════════════════════════════════════════
+
+For detailed information, see: LOGO_GUIDE.md
+
+Your logo is ready to use! 🎨✨

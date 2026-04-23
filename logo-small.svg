@@ -1,0 +1,16 @@
+<svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <circle cx="25" cy="25" r="23" fill="#0B0C10" stroke="#66FCF1" stroke-width="2"/>
+  
+  <!-- Letter S -->
+  <path d="M 15 12 Q 10 12 10 16 Q 10 19 14 20 L 18 21 Q 22 22 22 26 Q 22 30 18 30 Q 14 30 13 27" 
+        fill="none" stroke="#66FCF1" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Letter A -->
+  <path d="M 25 30 L 30 12 L 35 30 M 27 22 L 33 22" 
+        fill="none" stroke="#66FCF1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Accent dots -->
+  <circle cx="8" cy="25" r="1.5" fill="#45A29E"/>
+  <circle cx="42" cy="25" r="1.5" fill="#45A29E"/>
+</svg>

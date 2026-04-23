@@ -1,0 +1,12 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#0B0C10" rx="4"/>
+  
+  <!-- Letter S -->
+  <path d="M 9 8 Q 6 8 6 11 Q 6 13 9 14 L 12 15 Q 15 16 15 19 Q 15 22 12 22 Q 9 22 8 20" 
+        fill="none" stroke="#66FCF1" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Letter A -->
+  <path d="M 17 22 L 20 8 L 23 22 M 18 16 L 22 16" 
+        fill="none" stroke="#66FCF1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

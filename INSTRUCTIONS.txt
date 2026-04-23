@@ -1,0 +1,62 @@
+HOW TO ADD YOUR CERTIFICATES
+=============================
+
+STEP 1: Prepare Your Certificate Images
+----------------------------------------
+- Scan or take clear photos of your certificates
+- Save them as JPG or PNG files
+- Recommended size: 1200x900 pixels (or similar aspect ratio)
+- Keep file size under 500KB for faster loading
+
+STEP 2: Name Your Files
+------------------------
+Rename your certificate files to match these names:
+
+cert1.jpg  →  Full Stack Development (NxtWave CCBP 4.0)
+cert2.jpg  →  Cyber Defense using Python
+cert3.jpg  →  DevOps Training
+cert4.jpg  →  Project Management (CCBP 4.0)
+cert5.jpg  →  AWS Certification
+cert6.jpg  →  Hadoop Training
+
+STEP 3: Copy Files Here
+------------------------
+Copy all your renamed certificate files into THIS folder (certificates/)
+
+STEP 4: Test
+------------
+Open index.html in your browser and scroll to the Certificate Gallery section.
+Click on any certificate to view it in full size.
+
+ADDING MORE CERTIFICATES
+=========================
+
+If you have more than 6 certificates:
+
+1. Add more images as cert7.jpg, cert8.jpg, etc.
+2. Open index.html in a text editor
+3. Find the "Certificate Gallery" section
+4. Copy this code block:
+
+   <div class="certificate-item">
+       <img src="certificates/cert7.jpg" alt="Certificate 7" onclick="openModal(this)">
+       <p>Your Certificate Name</p>
+   </div>
+
+5. Paste it after the last certificate item
+6. Change the number and name accordingly
+
+TIPS
+====
+✓ Use high-quality images for better presentation
+✓ Ensure certificate text is readable
+✓ Keep consistent file naming (cert1, cert2, cert3...)
+✓ Test on mobile devices to ensure readability
+
+FEATURES
+========
+✓ Click any certificate to view full size
+✓ Close with X button or ESC key
+✓ Responsive design for all devices
+✓ Smooth hover animations
+✓ Professional gallery layout
